@@ -1,0 +1,58 @@
+{
+  "timestamp": "2026-11-30T13:08:39.578Z",
+  "baseUrl": "http://localhost:3001",
+  "testsPassed": 9,
+  "noKeyLeakVerified": true,
+  "samples": [
+    {
+      "endpoint": "/api/recommend",
+      "status": 200,
+      "length": 4030
+    },
+    {
+      "endpoint": "/api/recommend",
+      "status": 200,
+      "length": 4530
+    },
+    {
+      "endpoint": "/api/recommend",
+      "status": 200,
+      "length": 4401
+    },
+    {
+      "endpoint": "/api/recommend",
+      "status": 200,
+      "length": 3345
+    },
+    {
+      "endpoint": "/api/recommend",
+      "status": 200,
+      "length": 3312
+    },
+    {
+      "endpoint": "/api/recommend",
+      "status": 200,
+      "length": 2208
+    },
+    {
+      "endpoint": "/api/recommend",
+      "status": 200,
+      "length": 3421
+    },
+    {
+      "endpoint": "/api/recommend",
+      "status": 400,
+      "length": 113
+    },
+    {
+      "endpoint": "/api/recommend",
+      "status": 400,
+      "length": 93
+    },
+    {
+      "endpoint": "/api/recommend",
+      "status": 200,
+      "length": 3241
+    }
+  ]
+}

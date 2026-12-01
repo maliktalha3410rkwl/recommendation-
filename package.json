@@ -1,0 +1,42 @@
+{
+  "name": "ai-recommendation-generator",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "start": "node scripts/start-all.js",
+    "start:prod": "node server/index.js",
+    "render-build": "npm install && npm install --prefix server && npm run build",
+    "dev": "vite",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "vite",
+    "build": "vite build",
+    "build:index": "node server/scripts/build-index.js",
+    "validate:data": "node server/scripts/validate-data.js",
+    "enrich:data": "node server/scripts/enrich-recipes.js",
+    "export:prices": "node scripts/export-price-template.js",
+    "import:prices": "node scripts/import-prices.js",
+    "lint": "oxlint",
+    "test": "node test_suite.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "chart.js": "^4.6.2",
+    "lucide-react": "^1.61.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.4",
+    "tailwindcss": "^4.3.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "oxlint": "^1.88.0",
+    "vite": "^8.3.4"
+  }
+}

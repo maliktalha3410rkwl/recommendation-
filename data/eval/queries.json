@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q01",
+    "query": "ghar mein chicken, chawal, dahi hai, 4 log, spicy kuch banao",
+    "preferences": { "diet": "Halal", "cuisine": "Pakistani & South Asian", "cookingTime": "40 - 50 minutes", "allergies": "None" },
+    "expected": ["Chicken Biryani", "Chicken Karahi", "Chicken Pulao", "Lahori Murgh Channay", "Chicken Handi"]
+  },
+  {
+    "id": "q02",
+    "query": "aloo aur pyaz tamatar se jaldi sabzi banao",
+    "preferences": { "diet": "Vegetarian", "cuisine": "Pakistani & South Asian", "cookingTime": "20 - 30 minutes", "allergies": "None" },
+    "expected": ["Aloo Zeera", "Aloo Matar", "Aloo Gobi", "Aloo Tikki", "Aloo Ka Raita"]
+  },
+  {
+    "id": "q03",
+    "query": "nashta mein anday tamatar ya omelette jaldi",
+    "preferences": { "diet": "Any Diet", "cuisine": "Pakistani & South Asian", "cookingTime": "Under 15 minutes (Quick)", "allergies": "None" },
+    "expected": ["Anday Tamatar (Pakistani Scrambled Eggs)", "Khagina (Spiced Pakistani Eggs)", "Masala Omelette", "Anday Wala Bun Kebab"]
+  },
+  {
+    "id": "q04",
+    "query": "machli fry ya fish curry",
+    "preferences": { "diet": "Pescatarian", "cuisine": "Pakistani & South Asian", "cookingTime": "40 - 50 minutes", "allergies": "None" },
+    "expected": ["Masaledar Fish Curry (Machli Ka Salan)", "Lahori Fish Fry", "Grilled Fish Tikka", "Balochi Masala Fried Fish", "Quick Masala Pan-Seared Fish"]
+  },
+  {
+    "id": "q05",
+    "query": "jhinga prawns garlic tawa",
+    "preferences": { "diet": "Pescatarian", "cuisine": "Pakistani & South Asian", "cookingTime": "Under 15 minutes (Quick)", "allergies": "None" },
+    "expected": ["Tawa Garlic Prawns", "Prawn Karahi (Jhinga Karahi)", "Prawn Pulao"]
+  },
+  {
+    "id": "q06",
+    "query": "sindhi biryani ya sai bhaji",
+    "preferences": { "diet": "Any Diet", "cuisine": "Sindhi", "cookingTime": "1 hour+ (Slow Cook / Weekend)", "allergies": "None" },
+    "expected": ["Sindhi Biryani", "Sindhi Sai Bhaji", "Sindhi Curry", "Sindhi Palla Machli", "Sindhi Koki"]
+  },
+  {
+    "id": "q07",
+    "query": "peshawari namkeen rosh ya chapli kebab",
+    "preferences": { "diet": "Halal", "cuisine": "Pashtun", "cookingTime": "1 hour+ (Slow Cook / Weekend)", "allergies": "None" },
+    "expected": ["Peshawari Namkeen Rosh", "Chapli Kebab", "Peshawari Charsi Karahi", "Kabuli Pulao"]
+  },
+  {
+    "id": "q08",
+    "query": "balochi sajji ya dampukht",
+    "preferences": { "diet": "Halal", "cuisine": "Balochi", "cookingTime": "1 hour+ (Slow Cook / Weekend)", "allergies": "None" },
+    "expected": ["Balochi Chicken Sajji", "Balochi Mutton Tikka", "Balochi Dampukht", "Balochi Masala Fried Fish"]
+  },
+  {
+    "id": "q09",
+    "query": "kashmiri pink chai ya rogan josh",
+    "preferences": { "diet": "Any Diet", "cuisine": "Kashmiri", "cookingTime": "1 hour+ (Slow Cook / Weekend)", "allergies": "None" },
+    "expected": ["Kashmiri Chai (Pink Noon Chai)", "Kashmiri Rogan Josh", "Kashmiri Dum Aloo", "Kashmiri Haak (Collard Greens)"]
+  },
+  {
+    "id": "q10",
+    "query": "sarson ka saag aur makki ki roti",
+    "preferences": { "diet": "Vegetarian", "cuisine": "Punjabi", "cookingTime": "1 hour+ (Slow Cook / Weekend)", "allergies": "None" },
+    "expected": ["Sarson Ka Saag", "Makki Ki Roti"]
+  },
+  {
+    "id": "q11",
+    "query": "doodh aur chawal se meetha kheer ya phirni",
+    "preferences": { "diet": "Vegetarian", "cuisine": "Pakistani & South Asian", "cookingTime": "1 hour+ (Slow Cook / Weekend)", "allergies": "None" },
+    "expected": ["Kheer", "Phirni", "Zarda", "Sheer Khurma", "Shahi Tukray"]
+  },
+  {
+    "id": "q12",
+    "query": "thanda lassi ya mango sharbat garmi ke liye",
+    "preferences": { "diet": "Vegetarian", "cuisine": "Pakistani & South Asian", "cookingTime": "Under 15 minutes (Quick)", "allergies": "None" },
+    "expected": ["Sweet Lassi", "Namkeen Lassi (Salted Lassi)", "Mango Lassi", "Rooh Afza Milk Sharbat", "Shikanjabeen (Lemon Mint Cooler)"]
+  },
+  {
+    "id": "q13",
+    "query": "subah nashta halwa puri aur chanay",
+    "preferences": { "diet": "Vegetarian", "cuisine": "Pakistani & South Asian", "cookingTime": "1 hour+ (Slow Cook / Weekend)", "allergies": "None" },
+    "expected": ["Halwa Puri", "Suji Ka Halwa", "Chanay Masala"]
+  },
+  {
+    "id": "q14",
+    "query": "shami kebab ya seekh kebab snack",
+    "preferences": { "diet": "Halal", "cuisine": "Pakistani & South Asian", "cookingTime": "40 - 50 minutes", "allergies": "None" },
+    "expected": ["Chicken Seekh Kebab", "Chapli Kebab", "Shami Kebab"]
+  },
+  {
+    "id": "q15",
+    "query": "beef nihari ya paya slow cook",
+    "preferences": { "diet": "Halal", "cuisine": "Pakistani & South Asian", "cookingTime": "1 hour+ (Slow Cook / Weekend)", "allergies": "None" },
+    "expected": ["Beef Nihari", "Siri Paya", "Chicken Haleem", "Aloo Gosht"]
+  },
+  {
+    "id": "q16",
+    "query": "besan ke pakoray ya chilla",
+    "preferences": { "diet": "Vegan", "cuisine": "Pakistani & South Asian", "cookingTime": "40 - 50 minutes", "allergies": "None" },
+    "expected": ["Vegetable Pakora", "Besan Chilla (Savory Gram Flour Pancake)", "Sindhi Curry"]
+  },
+  {
+    "id": "q17",
+    "query": "daal chawal quick lunch",
+    "preferences": { "diet": "Vegan", "cuisine": "Pakistani & South Asian", "cookingTime": "40 - 50 minutes", "allergies": "Nut-Free" },
+    "expected": ["Daal Chawal (Masoor Dal & Rice)", "Quick Masoor Dal", "Dal Tadka", "Moong Dal Khichdi", "Dal Mash"]
+  },
+  {
+    "id": "q18",
+    "query": "palak paneer vegetarian",
+    "preferences": { "diet": "Vegetarian", "cuisine": "Pakistani & South Asian", "cookingTime": "40 - 50 minutes", "allergies": "None" },
+    "expected": ["Palak Paneer", "Sindhi Sai Bhaji", "Sarson Ka Saag"]
+  },
+  {
+    "id": "q19",
+    "query": "bhindi masala okra",
+    "preferences": { "diet": "Vegan", "cuisine": "Pakistani & South Asian", "cookingTime": "40 - 50 minutes", "allergies": "None" },
+    "expected": ["Bhindi Masala", "Tinda Masala", "Baingan Bharta", "Aloo Gobi"]
+  },
+  {
+    "id": "q20",
+    "query": "raita ya pudina chutney side",
+    "preferences": { "diet": "Vegetarian", "cuisine": "Pakistani & South Asian", "cookingTime": "Under 15 minutes (Quick)", "allergies": "None" },
+    "expected": ["Zeera Raita", "Mint Raita (Pudina Raita)", "Aloo Ka Raita", "Boondi Raita"]
+  },
+  {
+    "id": "q21",
+    "query": "high protein grilled chicken salad or tikka",
+    "preferences": { "diet": "High-Protein", "cuisine": "Pakistani & South Asian", "cookingTime": "20 - 30 minutes", "allergies": "None" },
+    "expected": ["Grilled Chicken Tikka Salad", "Chicken Shashlik", "Grilled Fish Tikka", "Chicken Tikka"]
+  },
+  {
+    "id": "q22",
+    "query": "chana chaat or kala chana healthy snack",
+    "preferences": { "diet": "Vegan", "cuisine": "Pakistani & South Asian", "cookingTime": "Under 15 minutes (Quick)", "allergies": "Gluten-Free" },
+    "expected": ["Chana Chaat", "Kala Chana Chaat", "Lobia & Cucumber Salad"]
+  },
+  {
+    "id": "q23",
+    "query": "keema matar minced beef peas",
+    "preferences": { "diet": "Halal", "cuisine": "Pakistani & South Asian", "cookingTime": "40 - 50 minutes", "allergies": "None" },
+    "expected": ["Keema Matar", "Qeema Paratha", "Kofta Curry", "Shami Kebab"]
+  },
+  {
+    "id": "q24",
+    "query": "doodh patti chai or peshawari kahwa",
+    "preferences": { "diet": "Any Diet", "cuisine": "Pakistani & South Asian", "cookingTime": "Under 15 minutes (Quick)", "allergies": "None" },
+    "expected": ["Doodh Patti Chai", "Peshawari Kahwa", "Kashmiri Chai (Pink Noon Chai)"]
+  },
+  {
+    "id": "q25",
+    "query": "rajma chawal or lobia masala beans",
+    "preferences": { "diet": "Vegan", "cuisine": "Pakistani & South Asian", "cookingTime": "1 hour+ (Slow Cook / Weekend)", "allergies": "None" },
+    "expected": ["Rajma Chawal", "Lobia Masala", "Lobia & Cucumber Salad", "Lauki Chana Dal"]
+  },
+  {
+    "id": "q26",
+    "query": "chicken yakhni soup light dinner",
+    "preferences": { "diet": "Halal", "cuisine": "Pakistani & South Asian", "cookingTime": "40 - 50 minutes", "allergies": "Dairy-Free" },
+    "expected": ["Chicken Yakhni Soup", "Chicken Shashlik", "Grilled Chicken Tikka Salad"]
+  },
+  {
+    "id": "q27",
+    "query": "kachumber salad or fruit chaat no cook",
+    "preferences": { "diet": "Vegan", "cuisine": "Pakistani & South Asian", "cookingTime": "Under 15 minutes (Quick)", "allergies": "Nut-Free" },
+    "expected": ["Kachumber Salad", "Fruit Chaat", "Lobia & Cucumber Salad", "Chana Chaat"]
+  },
+  {
+    "id": "q28",
+    "query": "garlic naan or whole wheat roti",
+    "preferences": { "diet": "Vegetarian", "cuisine": "Pakistani & South Asian", "cookingTime": "20 - 30 minutes", "allergies": "None" },
+    "expected": ["Garlic Naan", "Whole Wheat Roti (Chapati)", "Lachha Paratha", "Sindhi Koki"]
+  },
+  {
+    "id": "q29",
+    "query": "gajar ka halwa or gulab jamun dessert",
+    "preferences": { "diet": "Vegetarian", "cuisine": "Pakistani & South Asian", "cookingTime": "1 hour+ (Slow Cook / Weekend)", "allergies": "None" },
+    "expected": ["Gajar Ka Halwa", "Gulab Jamun", "Suji Ka Halwa", "Shahi Tukray"]
+  },
+  {
+    "id": "q30",
+    "query": "aloo paratha or qeema paratha breakfast",
+    "preferences": { "diet": "Any Diet", "cuisine": "Pakistani & South Asian", "cookingTime": "40 - 50 minutes", "allergies": "None" },
+    "expected": ["Aloo Paratha", "Qeema Paratha", "Lachha Paratha", "Meetha Paratha"]
+  }
+]

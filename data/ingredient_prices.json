@@ -1,0 +1,1291 @@
+[
+  {
+    "canonicalName": "Ajwain (Carom Seeds)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Almonds",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Apples",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Baking Powder",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Baking Soda",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Bananas",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Basil Seeds (Tukh Malanga)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Basmati Rice",
+    "aliases": [
+      "rice",
+      "chawal"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Beef Mince",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Beef Shank (with bone)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Bell Peppers (Capsicum)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Biryani Masala",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Black Pepper",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Black Peppercorns",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Black Salt",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Black-Eyed Peas (Lobia)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Boiled Black Chickpeas (Kala Chana)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Boiled Chickpeas",
+    "aliases": [
+      "chickpeas",
+      "chana",
+      "chanay"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Boneless Chicken",
+    "aliases": [
+      "chicken breast",
+      "chicken cubes"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Boneless White Fish Fillets (Rahu or Singhara)",
+    "aliases": [
+      "fish",
+      "rahu fish",
+      "singhara fish",
+      "white fish"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Boondi (Fried Gram Flour Drops)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Bottle Gourd (Lauki)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Bread Crumbs",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Bread Slices",
+    "aliases": [
+      "Bread Slice"
+    ],
+    "baseUnit": "piece",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Broken Wheat (Daliya)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Burger Buns",
+    "aliases": [],
+    "baseUnit": "piece",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Butter",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Carrots",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Cauliflower",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Chaat Masala",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Chana Dal (Split Chickpeas)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Chicken",
+    "aliases": [
+      "murghi",
+      "chicken meat"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Cloves",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Coconut (dried slices)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Cooking Oil",
+    "aliases": [
+      "oil",
+      "vegetable oil",
+      "tel"
+    ],
+    "baseUnit": "litre",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Coriander Powder",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Coriander Seeds",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Cornflour",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Cornmeal (Makai Ka Atta)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Cucumber",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Cumin Seeds",
+    "aliases": [
+      "zeera",
+      "jeera",
+      "cumin"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Dates (Chuhara)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Dried Plums (Aloo Bukhara)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Dried Red Chilies",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Eggplant (Baingan)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Eggs",
+    "aliases": [
+      "Egg"
+    ],
+    "baseUnit": "dozen",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Falooda Sev (Vermicelli Noodles)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Falsa Berries",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Fennel Powder (Saunf)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Fenugreek Seeds",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Fresh Coriander",
+    "aliases": [
+      "coriander",
+      "dhania",
+      "cilantro"
+    ],
+    "baseUnit": "bunch",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Fresh Cream",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Fresh Ginger",
+    "aliases": [
+      "Ginger",
+      "adrak"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Fresh Mint",
+    "aliases": [
+      "mint",
+      "mint leaves",
+      "pudina"
+    ],
+    "baseUnit": "bunch",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Garam Masala",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Garlic",
+    "aliases": [
+      "lehsan",
+      "garlic cloves"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Ghee",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Ginger Garlic Paste",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Ginger Powder",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Goat Trotters (Paya)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Golgappay Shells (ready-made puris)",
+    "aliases": [],
+    "baseUnit": "piece",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Gram Flour (Besan)",
+    "aliases": [
+      "besan",
+      "chickpea flour"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Grapes",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Green Cardamom",
+    "aliases": [
+      "Green Cardamom Powder"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Green Chilies",
+    "aliases": [
+      "green chili",
+      "green chillies",
+      "hari mirch"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Green Peas",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Green Tea Leaves",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Ground Rice (or Rice Flour)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Guavas",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Ice Cubes",
+    "aliases": [],
+    "baseUnit": "piece",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Jaggery (Gur) or Sugar",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Kashmiri Green Tea Leaves",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Kashmiri Red Chili Powder",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Kasuri Methi (Dried Fenugreek)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Kewra Water",
+    "aliases": [],
+    "baseUnit": "litre",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Korma Masala",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Lemon",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Lemon Juice",
+    "aliases": [],
+    "baseUnit": "litre",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Loose Black Tea Leaves",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Mash Dal (Split Black Gram, Skinless)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Milk",
+    "aliases": [
+      "Cold Full Fat Milk",
+      "Cold Milk",
+      "Full Fat Milk",
+      "doodh"
+    ],
+    "baseUnit": "litre",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Milk Powder",
+    "aliases": [],
+    "baseUnit": "litre",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Minced Beef",
+    "aliases": [
+      "beef mince",
+      "keema",
+      "qeema"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Minced Chicken",
+    "aliases": [
+      "chicken mince",
+      "chicken keema"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Mixed Lentils and Barley (Haleem Mix)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Mustard Greens (Sarson)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Mutton",
+    "aliases": [
+      "gosht",
+      "goat meat",
+      "lamb"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Mutton Liver (Kaleji)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Nihari Masala",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Okra (Bhindi)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Onions",
+    "aliases": [
+      "Onion",
+      "Onion (for koftay)",
+      "Onions (for gravy)",
+      "pyaz"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Oranges",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Palla Fish (or Hilsa/Pomfret)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Paneer",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Pistachios",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Pomegranate Seeds (Anardana)",
+    "aliases": [
+      "Pomegranate Seeds"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Pomfret Fish (or Rahu)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Potatoes",
+    "aliases": [
+      "Boiled Potatoes",
+      "Potato",
+      "aloo"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Prawns (cleaned and deveined)",
+    "aliases": [
+      "prawns",
+      "shrimp",
+      "jhinga"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Raisins",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Red Chili Flakes",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Red Chili Powder",
+    "aliases": [
+      "lal mirch",
+      "chili powder",
+      "chilli powder"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Red Kidney Beans (Rajma)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Red Lentils (Lal Masoor Dal)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Refined Flour (Maida)",
+    "aliases": [
+      "maida",
+      "all purpose flour"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Rice Flour",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Ripe Mangoes",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Roasted Cumin Powder",
+    "aliases": [
+      "Cumin Powder",
+      "Cumin Powder (roasted)"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Roasted Gram Flour (Chana Sattu)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Rose Syrup",
+    "aliases": [],
+    "baseUnit": "litre",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Rose Water",
+    "aliases": [],
+    "baseUnit": "litre",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Saffron",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Salt",
+    "aliases": [
+      "namak"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Semolina (Suji)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Spinach",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Sugar",
+    "aliases": [
+      "cheeni"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Tamarind Chutney",
+    "aliases": [],
+    "baseUnit": "litre",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Tamarind Pulp",
+    "aliases": [],
+    "baseUnit": "litre",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Tikka Masala",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Tinda (Apple Gourd)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Tomatoes",
+    "aliases": [
+      "Tomato",
+      "tamatar"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Turmeric Powder",
+    "aliases": [
+      "haldi",
+      "turmeric"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Vanilla or Kulfi Ice Cream",
+    "aliases": [],
+    "baseUnit": "piece",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Vermicelli (Seviyan)",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Water",
+    "aliases": [
+      "Cold Water"
+    ],
+    "baseUnit": "litre",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Whole Spices (Garam Masala Whole)",
+    "aliases": [
+      "Whole Spices (cinnamon, cloves, cardamom, bay leaf, black peppercorns)",
+      "Whole Spices (cinnamon, cloves, cardamom, bay leaf)",
+      "Whole Spices (cinnamon, cloves, cumin)"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Whole Wheat Flour",
+    "aliases": [
+      "atta",
+      "wheat flour"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Yellow Food Color",
+    "aliases": [],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Yellow Moong Dal",
+    "aliases": [
+      "Yellow Lentils (Masoor or Moong Dal)"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  },
+  {
+    "canonicalName": "Yogurt",
+    "aliases": [
+      "Yogurt (sour)",
+      "dahi",
+      "yoghurt"
+    ],
+    "baseUnit": "kg",
+    "pricePerUnit": null,
+    "priceRs": null,
+    "asOf": null,
+    "source": ""
+  }
+]

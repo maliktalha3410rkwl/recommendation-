@@ -1,0 +1,596 @@
+{
+  "total": 30,
+  "hitsAt5": 30,
+  "hitAt5": 1,
+  "mrr": 0.9833333333333333,
+  "rows": [
+    {
+      "id": "q01",
+      "query": "ghar mein chicken, chawal, dahi hai, 4 log, spicy kuch banao",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Chicken Karahi",
+        "Chicken Tikka",
+        "Lahori Murgh Channay",
+        "Moong Dal Khichdi",
+        "Prawn Pulao"
+      ],
+      "expected": [
+        "Chicken Biryani",
+        "Chicken Karahi",
+        "Chicken Pulao",
+        "Lahori Murgh Channay",
+        "Chicken Handi"
+      ]
+    },
+    {
+      "id": "q02",
+      "query": "aloo aur pyaz tamatar se jaldi sabzi banao",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 2,
+      "top5": [
+        "Chana Chaat",
+        "Aloo Ka Raita",
+        "Kachumber Salad",
+        "Aloo Zeera",
+        "Kala Chana Chaat"
+      ],
+      "expected": [
+        "Aloo Zeera",
+        "Aloo Matar",
+        "Aloo Gobi",
+        "Aloo Tikki",
+        "Aloo Ka Raita"
+      ]
+    },
+    {
+      "id": "q03",
+      "query": "nashta mein anday tamatar ya omelette jaldi",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Anday Tamatar (Pakistani Scrambled Eggs)",
+        "Khagina (Spiced Pakistani Eggs)",
+        "Anday Wala Bun Kebab",
+        "Besan Chilla (Savory Gram Flour Pancake)",
+        "Quick Masala Pan-Seared Fish"
+      ],
+      "expected": [
+        "Anday Tamatar (Pakistani Scrambled Eggs)",
+        "Khagina (Spiced Pakistani Eggs)",
+        "Masala Omelette",
+        "Anday Wala Bun Kebab"
+      ]
+    },
+    {
+      "id": "q04",
+      "query": "machli fry ya fish curry",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Masaledar Fish Curry (Machli Ka Salan)",
+        "Lahori Fish Fry",
+        "Balochi Masala Fried Fish",
+        "Sindhi Palla Machli",
+        "Quick Masala Pan-Seared Fish"
+      ],
+      "expected": [
+        "Masaledar Fish Curry (Machli Ka Salan)",
+        "Lahori Fish Fry",
+        "Grilled Fish Tikka",
+        "Balochi Masala Fried Fish",
+        "Quick Masala Pan-Seared Fish"
+      ]
+    },
+    {
+      "id": "q05",
+      "query": "jhinga prawns garlic tawa",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Tawa Garlic Prawns",
+        "Quick Masala Pan-Seared Fish"
+      ],
+      "expected": [
+        "Tawa Garlic Prawns",
+        "Prawn Karahi (Jhinga Karahi)",
+        "Prawn Pulao"
+      ]
+    },
+    {
+      "id": "q06",
+      "query": "sindhi biryani ya sai bhaji",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Sindhi Sai Bhaji",
+        "Sindhi Biryani",
+        "Sindhi Curry",
+        "Sindhi Palla Machli",
+        "Sindhi Koki"
+      ],
+      "expected": [
+        "Sindhi Biryani",
+        "Sindhi Sai Bhaji",
+        "Sindhi Curry",
+        "Sindhi Palla Machli",
+        "Sindhi Koki"
+      ]
+    },
+    {
+      "id": "q07",
+      "query": "peshawari namkeen rosh ya chapli kebab",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Peshawari Namkeen Rosh",
+        "Chapli Kebab",
+        "Peshawari Charsi Karahi",
+        "Peshawari Kahwa",
+        "Shami Kebab"
+      ],
+      "expected": [
+        "Peshawari Namkeen Rosh",
+        "Chapli Kebab",
+        "Peshawari Charsi Karahi",
+        "Kabuli Pulao"
+      ]
+    },
+    {
+      "id": "q08",
+      "query": "balochi sajji ya dampukht",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Balochi Dampukht",
+        "Balochi Chicken Sajji",
+        "Balochi Mutton Tikka",
+        "Balochi Masala Fried Fish",
+        "Peshawari Namkeen Rosh"
+      ],
+      "expected": [
+        "Balochi Chicken Sajji",
+        "Balochi Mutton Tikka",
+        "Balochi Dampukht",
+        "Balochi Masala Fried Fish"
+      ]
+    },
+    {
+      "id": "q09",
+      "query": "kashmiri pink chai ya rogan josh",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Kashmiri Chai (Pink Noon Chai)",
+        "Kashmiri Rogan Josh",
+        "Kashmiri Dum Aloo",
+        "Doodh Patti Chai",
+        "Kashmiri Haak (Collard Greens)"
+      ],
+      "expected": [
+        "Kashmiri Chai (Pink Noon Chai)",
+        "Kashmiri Rogan Josh",
+        "Kashmiri Dum Aloo",
+        "Kashmiri Haak (Collard Greens)"
+      ]
+    },
+    {
+      "id": "q10",
+      "query": "sarson ka saag aur makki ki roti",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Sarson Ka Saag",
+        "Makki Ki Roti",
+        "Kashmiri Haak (Collard Greens)",
+        "Palak Paneer",
+        "Punjabi Chana Masala"
+      ],
+      "expected": [
+        "Sarson Ka Saag",
+        "Makki Ki Roti"
+      ]
+    },
+    {
+      "id": "q11",
+      "query": "doodh aur chawal se meetha kheer ya phirni",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Kheer",
+        "Phirni",
+        "Zarda",
+        "Sheer Khurma",
+        "Moong Dal Khichdi"
+      ],
+      "expected": [
+        "Kheer",
+        "Phirni",
+        "Zarda",
+        "Sheer Khurma",
+        "Shahi Tukray"
+      ]
+    },
+    {
+      "id": "q12",
+      "query": "thanda lassi ya mango sharbat garmi ke liye",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Mango Lassi",
+        "Sweet Lassi",
+        "Namkeen Lassi (Salted Lassi)",
+        "Shikanjabeen (Lemon Mint Cooler)",
+        "Rooh Afza Milk Sharbat"
+      ],
+      "expected": [
+        "Sweet Lassi",
+        "Namkeen Lassi (Salted Lassi)",
+        "Mango Lassi",
+        "Rooh Afza Milk Sharbat",
+        "Shikanjabeen (Lemon Mint Cooler)"
+      ]
+    },
+    {
+      "id": "q13",
+      "query": "subah nashta halwa puri aur chanay",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Halwa Puri",
+        "Chanay Masala",
+        "Golgappay",
+        "Suji Ka Halwa",
+        "Chana Chaat"
+      ],
+      "expected": [
+        "Halwa Puri",
+        "Suji Ka Halwa",
+        "Chanay Masala"
+      ]
+    },
+    {
+      "id": "q14",
+      "query": "shami kebab ya seekh kebab snack",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Chicken Seekh Kebab",
+        "Chapli Kebab",
+        "Anday Wala Bun Kebab",
+        "Aloo Tikki"
+      ],
+      "expected": [
+        "Chicken Seekh Kebab",
+        "Chapli Kebab",
+        "Shami Kebab"
+      ]
+    },
+    {
+      "id": "q15",
+      "query": "beef nihari ya paya slow cook",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Beef Nihari",
+        "Siri Paya",
+        "Kofta Curry",
+        "Keema Matar",
+        "Shami Kebab"
+      ],
+      "expected": [
+        "Beef Nihari",
+        "Siri Paya",
+        "Chicken Haleem",
+        "Aloo Gosht"
+      ]
+    },
+    {
+      "id": "q16",
+      "query": "besan ke pakoray ya chilla",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Besan Chilla (Savory Gram Flour Pancake)",
+        "Vegetable Pakora",
+        "Sindhi Curry",
+        "Sattu Sharbat",
+        "Aloo Paratha"
+      ],
+      "expected": [
+        "Vegetable Pakora",
+        "Besan Chilla (Savory Gram Flour Pancake)",
+        "Sindhi Curry"
+      ]
+    },
+    {
+      "id": "q17",
+      "query": "daal chawal quick lunch",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Daal Chawal (Masoor Dal & Rice)",
+        "Quick Masoor Dal",
+        "Chana Pulao",
+        "Dal Tadka",
+        "Lauki Chana Dal"
+      ],
+      "expected": [
+        "Daal Chawal (Masoor Dal & Rice)",
+        "Quick Masoor Dal",
+        "Dal Tadka",
+        "Moong Dal Khichdi",
+        "Dal Mash"
+      ]
+    },
+    {
+      "id": "q18",
+      "query": "palak paneer vegetarian",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Palak Paneer",
+        "Kashmiri Haak (Collard Greens)",
+        "Sindhi Sai Bhaji",
+        "Vegetable Pakora"
+      ],
+      "expected": [
+        "Palak Paneer",
+        "Sindhi Sai Bhaji",
+        "Sarson Ka Saag"
+      ]
+    },
+    {
+      "id": "q19",
+      "query": "bhindi masala okra",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Bhindi Masala",
+        "Sindhi Curry",
+        "Tinda Masala",
+        "Punjabi Chana Masala",
+        "Chanay Masala"
+      ],
+      "expected": [
+        "Bhindi Masala",
+        "Tinda Masala",
+        "Baingan Bharta",
+        "Aloo Gobi"
+      ]
+    },
+    {
+      "id": "q20",
+      "query": "raita ya pudina chutney side",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Mint Raita (Pudina Raita)",
+        "Mint Chutney (Hari Chutney)",
+        "Boondi Raita",
+        "Zeera Raita",
+        "Aloo Ka Raita"
+      ],
+      "expected": [
+        "Zeera Raita",
+        "Mint Raita (Pudina Raita)",
+        "Aloo Ka Raita",
+        "Boondi Raita"
+      ]
+    },
+    {
+      "id": "q21",
+      "query": "high protein grilled chicken salad or tikka",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Grilled Chicken Tikka Salad",
+        "Grilled Fish Tikka",
+        "Lobia & Cucumber Salad",
+        "Chicken Shashlik",
+        "Tawa Garlic Prawns"
+      ],
+      "expected": [
+        "Grilled Chicken Tikka Salad",
+        "Chicken Shashlik",
+        "Grilled Fish Tikka",
+        "Chicken Tikka"
+      ]
+    },
+    {
+      "id": "q22",
+      "query": "chana chaat or kala chana healthy snack",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Kala Chana Chaat",
+        "Chana Chaat",
+        "Fruit Chaat"
+      ],
+      "expected": [
+        "Chana Chaat",
+        "Kala Chana Chaat",
+        "Lobia & Cucumber Salad"
+      ]
+    },
+    {
+      "id": "q23",
+      "query": "keema matar minced beef peas",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Keema Matar",
+        "Qeema Paratha",
+        "Aloo Matar",
+        "Chapli Kebab",
+        "Chana Pulao"
+      ],
+      "expected": [
+        "Keema Matar",
+        "Qeema Paratha",
+        "Kofta Curry",
+        "Shami Kebab"
+      ]
+    },
+    {
+      "id": "q24",
+      "query": "doodh patti chai or peshawari kahwa",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Doodh Patti Chai",
+        "Peshawari Kahwa",
+        "Rooh Afza Milk Sharbat",
+        "Daliya Porridge (Sweet Milk Daliya)",
+        "Sweet Lassi"
+      ],
+      "expected": [
+        "Doodh Patti Chai",
+        "Peshawari Kahwa",
+        "Kashmiri Chai (Pink Noon Chai)"
+      ]
+    },
+    {
+      "id": "q25",
+      "query": "rajma chawal or lobia masala beans",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Rajma Chawal",
+        "Lobia Masala",
+        "Punjabi Chana Masala",
+        "Chana Pulao",
+        "Daal Chawal (Masoor Dal & Rice)"
+      ],
+      "expected": [
+        "Rajma Chawal",
+        "Lobia Masala",
+        "Lobia & Cucumber Salad",
+        "Lauki Chana Dal"
+      ]
+    },
+    {
+      "id": "q26",
+      "query": "chicken yakhni soup light dinner",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Chicken Yakhni Soup",
+        "Spiced Moong Dal Soup",
+        "Chicken Shashlik"
+      ],
+      "expected": [
+        "Chicken Yakhni Soup",
+        "Chicken Shashlik",
+        "Grilled Chicken Tikka Salad"
+      ]
+    },
+    {
+      "id": "q27",
+      "query": "kachumber salad or fruit chaat no cook",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Kachumber Salad",
+        "Fruit Chaat",
+        "Kala Chana Chaat",
+        "Chana Chaat",
+        "Lobia & Cucumber Salad"
+      ],
+      "expected": [
+        "Kachumber Salad",
+        "Fruit Chaat",
+        "Lobia & Cucumber Salad",
+        "Chana Chaat"
+      ]
+    },
+    {
+      "id": "q28",
+      "query": "garlic naan or whole wheat roti",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Whole Wheat Roti (Chapati)",
+        "Garlic Naan",
+        "Lachha Paratha",
+        "Meetha Paratha",
+        "Sindhi Koki"
+      ],
+      "expected": [
+        "Garlic Naan",
+        "Whole Wheat Roti (Chapati)",
+        "Lachha Paratha",
+        "Sindhi Koki"
+      ]
+    },
+    {
+      "id": "q29",
+      "query": "gajar ka halwa or gulab jamun dessert",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Gajar Ka Halwa",
+        "Gulab Jamun",
+        "Suji Ka Halwa",
+        "Halwa Puri",
+        "Sheer Khurma"
+      ],
+      "expected": [
+        "Gajar Ka Halwa",
+        "Gulab Jamun",
+        "Suji Ka Halwa",
+        "Shahi Tukray"
+      ]
+    },
+    {
+      "id": "q30",
+      "query": "aloo paratha or qeema paratha breakfast",
+      "tier": "a_all_filters",
+      "hit": true,
+      "rank": 1,
+      "top5": [
+        "Qeema Paratha",
+        "Aloo Paratha",
+        "Meetha Paratha",
+        "Keema Matar",
+        "Lachha Paratha"
+      ],
+      "expected": [
+        "Aloo Paratha",
+        "Qeema Paratha",
+        "Lachha Paratha",
+        "Meetha Paratha"
+      ]
+    }
+  ]
+}
